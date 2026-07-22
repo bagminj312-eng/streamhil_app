@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+wordcloud
+google-api-python-client
+google-generativeai
+konlpy
+textblob
+langdetect
+openpyxl
+pillow
